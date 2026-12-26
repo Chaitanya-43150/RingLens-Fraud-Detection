@@ -16,3 +16,20 @@ Training seeds 0–3 exclude relay rings. We inspected relay behaviour during ru
 Target under one second per 5000-row batch on this laptop. Scoring alone took 37–47 ms for these scenarios, excluding startup and file reads. The checker also completed two consistent runs. No production latency claim.
 
 The local PS-02 starter README defines fields and constraints. The official brief at https://buildforbillions.truebalance.net/ motivates typed links and the scenario types. Ring sizes, prevalence within the permitted range, PIN pool, times, channel mix, names and ticket distributions are simulation choices, not measured Indian base rates. PIN values do not represent verified city tiers. No UPI field is emitted because the starter CSV excludes it. Public calibration is outstanding.
+
+## Paired stress tests
+
+Run python stress.py for the current model. To reproduce the comparison, export run.py from Git commit 26f99cd into baseline.py and run python stress.py --baseline baseline.py. Each row is an arithmetic mean across seeds 810 through 819 using the checker formula. Each scenario modifies the same underlying files. These are synthetic sensitivity checks, not independent estimates of production performance.
+
+| Scenario | Previous | Revised | Revised mean false alerts |
+| --- | ---: | ---: | ---: |
+| Original generator | 97.86 | 98.11 | 0 |
+| Scattered phone sharing | 66.16 | 96.59 | 3 |
+| Single PIN code | 92.05 | 97.21 | 0 |
+| Weekly applications | 97.36 | 98.03 | 0 |
+| Rings joined by a SIM | 77.73 | 81.31 | 0 |
+| Rapid phone sharing | 61.10 | 61.26 | 150 |
+
+In the rapid scenario false alerts increased from 146.4 to 150 even though the composite score slightly improved. Each shared-phone scenario assigns 150 unlinked legitimate records to 25 groups of six. Rapid groups submit hourly. The bridge case links one member of each of three rings through a SIM and can also remove an original SIM connection. The bridge heuristic increased mean missed applications from 5.4 to 6.8 while improving ring recall from 44.3% to 52.7%.
+
+Batch scoring discards a link connecting 2–5 rows only when all of them have distinct, mutually disjoint alternative anchors supported by at least three records each. Arrival mode keeps links because later anchors cannot be assumed. Device-only groups of five or more rows get a 0.35 multiplier when a gap exceeds seven days and no three submissions fall within 24 hours. Otherwise five distinct identities set a 0.60 floor. These heuristic thresholds require independent validation. On seed 26 the arrival count increased from 130 to 133 out of 195 and the full-file result stayed at 189.

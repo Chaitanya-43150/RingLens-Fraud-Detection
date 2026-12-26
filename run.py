@@ -1,5 +1,6 @@
 """Batch graph inference. Frozen weights embedded for offline scoring."""
-import argparse, csv, json, math
+import argparse, csv, math
+from time import perf_counter_ns
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -21,10 +22,23 @@ def components(rows):
     for i,a in enumerate(rows):
         for k in KEYS:
             buckets[k,a[k].strip()].append(i)
+    # A single reused identifier can join otherwise independent clusters.
+    # Separate a bridge only if each endpoint has its own distinct strong
+    # anchor (at least three rows), with no anchor repeated on the bridge.
+    anchors=defaultdict(set)
+    for link,ids in buckets.items():
+        if len(ids)>=3:
+            for i in ids:
+                anchors[i].add(link)
+
     edges=defaultdict(list)
     for (k,v),ids in buckets.items():
         if len(ids)<2:
             continue
+        if 2<=len(ids)<=5:
+            other=[anchors[i]-{(k,v)} for i in ids]
+            if all(other) and len(set().union(*other))==sum(map(len,other)):
+                continue
         for i in ids:
             edges[i].append((k,v))
     seen=set()
@@ -71,6 +85,15 @@ def assess(group,links):
         key=next(iter(links))[0]
         if key=='device_id' and len(group)<=4:
             risk*=0.45
+        elif key=='device_id':
+            # One device connecting scattered visitors is weak evidence.
+            # Preserve concentrated activity even if it spans many weeks.
+            times=[timestamp(a) for a in group]
+            burst=any(y-x<=86400 for x,y in zip(times,times[2:]))
+            if not burst and any(y-x>7*86400 for x,y in zip(times,times[1:])):
+                risk*=0.35
+            elif people>=5:
+                risk=max(risk,0.60)
         elif key in ('sim_hash','payout_account_hash') and people>=3:
             risk=max(risk,0.8)
     return risk
@@ -80,6 +103,30 @@ def score(rows):
         risk=assess(group,links)
         ring='G%04d'%i if risk>=0.5 else ''
         yield group,links,risk,ring
+
+def replay(rows):
+    index = defaultdict(set)
+    groups = {}
+    for a in sorted(rows, key=lambda a: (timestamp(a), a['application_id'])):
+        start = perf_counter_ns()
+        keys = [(k, a[k].strip()) for k in KEYS]
+        roots = sorted({groups[i][0] for key in keys for i in index.get(key, ())})
+        root = roots[0] if roots else a['application_id']
+        members = [a]
+        links = {}
+        for r in roots:
+            _, prior, shared = groups[r]
+            members.extend(prior)
+            links.update(shared)
+        for key in keys:
+            index[key].add(a['application_id'])
+            if len(index[key]) > 1:
+                links[key] = index[key]
+        members.sort(key=timestamp)
+        for m in members:
+            groups[m['application_id']] = (root, members, links)
+        risk = assess(members,links)
+        yield a['application_id'], risk, len(members), (perf_counter_ns()-start)/1e6
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()

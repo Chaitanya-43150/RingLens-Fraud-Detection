@@ -1,5 +1,6 @@
+import json
 from generate import generate,FAMILIES
-from run import components,features,predict,MODEL,json,WEIGHTS,math
+from run import components,features,predict,MODEL,WEIGHTS,math
 
 # Fit logistic regression on independent graphs. Relay is never seen in training.
 def train():

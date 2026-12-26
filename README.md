@@ -19,10 +19,11 @@ Only the input CSV is opened for reading by the scoring logic. The model coeffic
     python -m unittest
     python benchmark.py
     python evaluate.py
+    python stress.py
     python replay.py testcases/applications.csv arrivals.csv
     python view.py
 
-Generation recreates both labelled test files. Training recreates models/weights.json from separate seeds. It verifies the frozen coefficients without changing run.py. For a new model, explicitly review and replace WEIGHTS before validation. The benchmark compares a simple any-link rule, the frozen model and chronological replay. evaluate.py removes links and perturbs locations. replay.py logs per-arrival latency, which varies between runs. The checker calls only run.py.
+Generation recreates both labelled test files. Training recreates models/weights.json from separate seeds. It verifies the frozen coefficients without changing run.py. For a new model, explicitly review and replace WEIGHTS before validation. The benchmark compares a simple any-link rule, the frozen model and chronological replay. evaluate.py removes links and perturbs locations. The replay function in run.py processes events chronologically. The replay.py wrapper logs per-arrival latency, which varies between runs. The checker calls only run.py.
 
 Optional notebook 01_data_review.ipynb needs a Jupyter kernel. Its command-line equivalent is python review_data.py.
 
