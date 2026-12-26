@@ -1,0 +1,236 @@
+%PDF-1.4
+1 0 obj
+<</Type /Catalog /Pages 2 0 R>>
+endobj
+2 0 obj
+<</Type /Pages /Count 6 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R]>>
+endobj
+3 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding>>
+endobj
+4 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding>>
+endobj
+5 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 6 0 R>>
+endobj
+6 0 obj
+<</Length 1528>>
+stream
+1.0 1.0 1.0 rg 0 0 960 540 re f
+0.0 0.475 0.412 rg 0 531 960 9 re f
+BT /F2 14 Tf 0.0 0.475 0.412 rg 46 489 Td (RINGLENS    /    PS-02                                     FRAUD REVIEW) Tj ET
+BT /F2 34 Tf 0.063 0.169 0.251 rg 46 425 Td (RingLens finds connected loan applications) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 385 Td (A phone can belong to a family or link a fraud ring. On our synthetic test file, flagging) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 361 Td (every shared device would send 547 legitimate applications to review.) Tj ET
+0.749 0.827 0.827 rg 46 52 864 1 re f
+BT /F2 12 Tf 0.263 0.376 0.467 rg 46 25 Td (BUILD FOR BILLIONS     /     IIT GUWAHATI                                  SYNTHETIC DATA ONLY) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 300 Td (Shared device) Tj ET
+0.937 0.961 0.957 rg 295 297 390 18 re f
+0.0 0.475 0.412 rg 295 297 390.0 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 300 Td (636 applications) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 224 Td (Legitimate) Tj ET
+0.937 0.961 0.957 rg 295 221 390 18 re f
+0.0 0.475 0.412 rg 295 221 335.42452830188677 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 224 Td (547 of 636) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 148 Td (Ring members) Tj ET
+0.937 0.961 0.957 rg 295 145 390 18 re f
+0.667 0.267 0.106 rg 295 145 54.5754716981132 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 148 Td (89 of 636) Tj ET
+BT /F2 15 Tf 0.0 0.475 0.412 rg 46 72 Td (The simulator supplies labels for evaluation. The scoring program never reads them.) Tj ET
+endstream
+endobj
+7 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 8 0 R>>
+endobj
+8 0 obj
+<</Length 2142>>
+stream
+1.0 1.0 1.0 rg 0 0 960 540 re f
+0.0 0.475 0.412 rg 0 531 960 9 re f
+BT /F2 14 Tf 0.0 0.475 0.412 rg 46 489 Td (RINGLENS    /    PS-02                                     METHOD) Tj ET
+BT /F2 34 Tf 0.063 0.169 0.251 rg 46 425 Td (A repeated identifier links two applications) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 385 Td (We keep devices, SIMs and payout accounts separate. A matching string across different) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 361 Td (fields creates no link.) Tj ET
+0.749 0.827 0.827 rg 46 52 864 1 re f
+BT /F2 12 Tf 0.263 0.376 0.467 rg 46 25 Td (BUILD FOR BILLIONS     /     IIT GUWAHATI                                  SYNTHETIC DATA ONLY) Tj ET
+0.063 0.169 0.251 rg 46 288 864 45 re f
+BT /F2 16 Tf 1.0 1.0 1.0 rg 60 304 Td (Evidence) Tj ET
+BT /F2 16 Tf 1.0 1.0 1.0 rg 295 304 Td (Processing) Tj ET
+BT /F2 16 Tf 1.0 1.0 1.0 rg 490 304 Td (Role) Tj ET
+BT /F2 16 Tf 1.0 1.0 1.0 rg 700 304 Td (Decision) Tj ET
+0.937 0.961 0.957 rg 46 241 864 45 re f
+BT /F1 16 Tf 0.063 0.169 0.251 rg 60 257 Td (Identifier) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 295 257 Td (Exact match) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 490 257 Td (Link rows) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 700 257 Td (Build groups) Tj ET
+1.0 1.0 1.0 rg 46 194 864 45 re f
+BT /F1 16 Tf 0.063 0.169 0.251 rg 60 210 Td (Name and DOB) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 295 210 Td (Distinct pairs) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 490 210 Td (Count people) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 700 210 Td (Check retries) Tj ET
+0.937 0.961 0.957 rg 46 147 864 45 re f
+BT /F1 16 Tf 0.063 0.169 0.251 rg 60 163 Td (Time and PIN) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 295 163 Td (Span and variety) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 490 163 Td (Add context) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 700 163 Td (Score group) Tj ET
+1.0 1.0 1.0 rg 46 100 864 45 re f
+BT /F1 16 Tf 0.063 0.169 0.251 rg 60 116 Td (Review rules) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 295 116 Td (Adjust score) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 490 116 Td (Cutoff 0.50) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 700 116 Td (Route to analyst) Tj ET
+endstream
+endobj
+9 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 10 0 R>>
+endobj
+10 0 obj
+<</Length 2241>>
+stream
+1.0 1.0 1.0 rg 0 0 960 540 re f
+0.0 0.475 0.412 rg 0 531 960 9 re f
+BT /F2 14 Tf 0.0 0.475 0.412 rg 46 489 Td (RINGLENS    /    PS-02                                     G1058    /    ARRIVAL REPLAY) Tj ET
+BT /F2 34 Tf 0.063 0.169 0.251 rg 46 425 Td (Four applications connect in eleven minutes) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 385 Td (The last application shares the third applicant’s device. The first and last applications) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 361 Td (have no direct match. The graph reveals their indirect connection.) Tj ET
+0.749 0.827 0.827 rg 46 52 864 1 re f
+BT /F2 12 Tf 0.263 0.376 0.467 rg 46 25 Td (BUILD FOR BILLIONS     /     IIT GUWAHATI                                  SYNTHETIC DATA ONLY) Tj ET
+0.063 0.169 0.251 rg 48 216 137 44 re f
+BT /F2 18 Tf 1.0 1.0 1.0 rg 74 232 Td (A01110) Tj ET
+BT /F1 17 Tf 0.263 0.376 0.467 rg 74 300 Td (15:09:17) Tj ET
+BT /F2 17 Tf 0.0 0.475 0.412 rg 67 174 Td (Risk 0.0) Tj ET
+0.0 0.475 0.412 RG 3 w 185 238 m 273 238 l S
+BT /F2 14 Tf 0.0 0.475 0.412 rg 191 268 Td (Device) Tj ET
+BT /F1 13 Tf 0.263 0.376 0.467 rg 191 208 Td (ca152) Tj ET
+0.063 0.169 0.251 rg 273 216 137 44 re f
+BT /F2 18 Tf 1.0 1.0 1.0 rg 299 232 Td (A04350) Tj ET
+BT /F1 17 Tf 0.263 0.376 0.467 rg 299 300 Td (15:13:00) Tj ET
+BT /F2 17 Tf 0.0 0.475 0.412 rg 292 174 Td (Risk 0.3) Tj ET
+0.0 0.475 0.412 RG 3 w 410 238 m 498 238 l S
+BT /F2 14 Tf 0.0 0.475 0.412 rg 416 268 Td (SIM) Tj ET
+BT /F1 13 Tf 0.263 0.376 0.467 rg 416 208 Td (a2f92) Tj ET
+0.0 0.475 0.412 rg 498 216 137 44 re f
+BT /F2 18 Tf 1.0 1.0 1.0 rg 524 232 Td (A04513) Tj ET
+BT /F1 17 Tf 0.263 0.376 0.467 rg 524 300 Td (15:17:05) Tj ET
+BT /F2 17 Tf 0.0 0.475 0.412 rg 517 174 Td (Risk 85.0) Tj ET
+0.0 0.475 0.412 RG 3 w 635 238 m 723 238 l S
+BT /F2 14 Tf 0.0 0.475 0.412 rg 641 268 Td (Device) Tj ET
+BT /F1 13 Tf 0.263 0.376 0.467 rg 641 208 Td (3997f) Tj ET
+0.0 0.475 0.412 rg 723 216 137 44 re f
+BT /F2 18 Tf 1.0 1.0 1.0 rg 749 232 Td (A03633) Tj ET
+BT /F1 17 Tf 0.263 0.376 0.467 rg 749 300 Td (15:20:38) Tj ET
+BT /F2 17 Tf 0.0 0.475 0.412 rg 742 174 Td (Risk 85.0) Tj ET
+BT /F2 15 Tf 0.0 0.475 0.412 rg 46 72 Td (Each score uses evidence available at arrival. Scores range from 0 to 100 and are not probabilities.) Tj ET
+endstream
+endobj
+11 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 12 0 R>>
+endobj
+12 0 obj
+<</Length 1490>>
+stream
+1.0 1.0 1.0 rg 0 0 960 540 re f
+0.0 0.475 0.412 rg 0 531 960 9 re f
+BT /F2 14 Tf 0.0 0.475 0.412 rg 46 489 Td (RINGLENS    /    PS-02                                     OPERATING POINT) Tj ET
+BT /F2 34 Tf 0.063 0.169 0.251 rg 46 425 Td (Earlier decisions have less evidence) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 385 Td (At the same review threshold of 0.50, a chronological replay flags 59 fewer ring members) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 361 Td (than a retrospective analysis of the complete file.) Tj ET
+0.749 0.827 0.827 rg 46 52 864 1 re f
+BT /F2 12 Tf 0.263 0.376 0.467 rg 46 25 Td (BUILD FOR BILLIONS     /     IIT GUWAHATI                                  SYNTHETIC DATA ONLY) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 300 Td (Full file) Tj ET
+0.937 0.961 0.957 rg 295 297 390 18 re f
+0.0 0.475 0.412 rg 295 297 378.0 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 300 Td (189 of 195) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 224 Td (At arrival) Tj ET
+0.937 0.961 0.957 rg 295 221 390 18 re f
+0.0 0.475 0.412 rg 295 221 260.0 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 224 Td (130 of 195) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 148 Td (Missed at arrival) Tj ET
+0.937 0.961 0.957 rg 295 145 390 18 re f
+0.667 0.267 0.106 rg 295 145 130.0 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 148 Td (65 of 195) Tj ET
+BT /F2 15 Tf 0.0 0.475 0.412 rg 46 72 Td (Both views had zero false alerts on this simulation. Real applicants may share more identifiers.) Tj ET
+endstream
+endobj
+13 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 14 0 R>>
+endobj
+14 0 obj
+<</Length 1698>>
+stream
+1.0 1.0 1.0 rg 0 0 960 540 re f
+0.0 0.475 0.412 rg 0 531 960 9 re f
+BT /F2 14 Tf 0.0 0.475 0.412 rg 46 489 Td (RINGLENS    /    PS-02                                     LOCAL CHECKER) Tj ET
+BT /F2 34 Tf 0.063 0.169 0.251 rg 46 425 Td (The checker scores ranking and grouping) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 385 Td (The draft checker weights recall at a 2% false-positive rate twice as heavily as each ring) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 361 Td (metric. A predicted group matches when Jaccard overlap reaches 0.50.) Tj ET
+0.749 0.827 0.827 rg 46 52 864 1 re f
+BT /F2 12 Tf 0.263 0.376 0.467 rg 46 25 Td (BUILD FOR BILLIONS     /     IIT GUWAHATI                                  SYNTHETIC DATA ONLY) Tj ET
+0.063 0.169 0.251 rg 46 288 864 45 re f
+BT /F2 16 Tf 1.0 1.0 1.0 rg 60 304 Td (Test set) Tj ET
+BT /F2 16 Tf 1.0 1.0 1.0 rg 295 304 Td (Recall at 2%) Tj ET
+BT /F2 16 Tf 1.0 1.0 1.0 rg 490 304 Td (Ring precision) Tj ET
+BT /F2 16 Tf 1.0 1.0 1.0 rg 700 304 Td (Ring recall) Tj ET
+0.937 0.961 0.957 rg 46 241 864 45 re f
+BT /F1 16 Tf 0.063 0.169 0.251 rg 60 257 Td (Our 5,000 rows) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 295 257 Td (96.9%) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 490 257 Td (100%) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 700 257 Td (93.3%) Tj ET
+1.0 1.0 1.0 rg 46 194 864 45 re f
+BT /F1 16 Tf 0.063 0.169 0.251 rg 60 210 Td (Kit sample, 200 rows) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 295 210 Td (100%) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 490 210 Td (100%) Tj ET
+BT /F1 16 Tf 0.063 0.169 0.251 rg 700 210 Td (66.7%) Tj ET
+BT /F2 15 Tf 0.0 0.475 0.412 rg 46 72 Td (Local scores are 96.8 and 91.7 out of 100. Neither predicts the hidden score.) Tj ET
+endstream
+endobj
+15 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 16 0 R>>
+endobj
+16 0 obj
+<</Length 1359>>
+stream
+1.0 1.0 1.0 rg 0 0 960 540 re f
+0.0 0.475 0.412 rg 0 531 960 9 re f
+BT /F2 14 Tf 0.0 0.475 0.412 rg 46 489 Td (RINGLENS    /    PS-02                                     STRESS TEST) Tj ET
+BT /F2 34 Tf 0.063 0.169 0.251 rg 46 425 Td (Without a link, the graph cannot help) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 385 Td (We removed the shared identifiers from a separate relay simulation. All 188 members became) Tj ET
+BT /F1 18 Tf 0.263 0.376 0.467 rg 46 361 Td (isolated and escaped detection.) Tj ET
+0.749 0.827 0.827 rg 46 52 864 1 re f
+BT /F2 12 Tf 0.263 0.376 0.467 rg 46 25 Td (BUILD FOR BILLIONS     /     IIT GUWAHATI                                  SYNTHETIC DATA ONLY) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 300 Td (With links) Tj ET
+0.937 0.961 0.957 rg 295 297 390 18 re f
+0.0 0.475 0.412 rg 295 297 390.0 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 300 Td (188 detected) Tj ET
+BT /F2 17 Tf 0.063 0.169 0.251 rg 46 224 Td (Without links) Tj ET
+0.937 0.961 0.957 rg 295 221 390 18 re f
+0.0 0.475 0.412 rg 295 221 0.0 18 re f
+BT /F2 17 Tf 0.063 0.169 0.251 rg 710 224 Td (0 detected) Tj ET
+BT /F1 17 Tf 0.263 0.376 0.467 rg 46 152 Td (The detector also risks merging unrelated households through a popular shared phone. These) Tj ET
+BT /F1 17 Tf 0.263 0.376 0.467 rg 46 128 Td (scenarios need independent testing before deployment.) Tj ET
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000144 00000 n 
+0000000239 00000 n 
+0000000339 00000 n 
+0000000469 00000 n 
+0000002047 00000 n 
+0000002177 00000 n 
+0000004369 00000 n 
+0000004500 00000 n 
+0000006792 00000 n 
+0000006924 00000 n 
+0000008465 00000 n 
+0000008597 00000 n 
+0000010346 00000 n 
+0000010478 00000 n 
+trailer
+<</Size 17 /Root 1 0 R>>
+startxref
+11888
+%%EOF

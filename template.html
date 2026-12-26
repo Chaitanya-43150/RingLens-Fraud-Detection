@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>RingLens • Review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f6;color:#132942;font:15px system-ui}header{background:#12283d;color:white;padding:22px 5%;font-size:22px}header span{float:right;color:#75dfc6;font-size:14px}main{margin:28px auto;width:92%;max-width:1200px;display:grid;grid-template-columns:240px 1fr;gap:20px}section,aside{background:white;padding:21px;border-radius:15px;min-width:0;overflow:auto}aside{max-height:88vh}button{display:block;text-align:left;width:100%;border:none;background:white;border-bottom:1px solid #dde5ed;padding:16px 8px;font:inherit;color:inherit;cursor:pointer}button:hover,.active{background:#d9f5ed;color:#075945}b{float:right;color:#ab480c}h2,h3{margin:0 0 14px}p{color:#51657a;line-height:1.6}svg{width:100%;background:#f6f9fa;border-radius:12px}table{width:100%;font-size:14px;text-align:left;border-collapse:collapse}td,th{border-bottom:1px solid #e6edf4;padding:10px}small{color:#586f83}@media(max-width:760px){main{display:block}aside{max-height:200px;margin-bottom:10px}}
+</style><header>◎ &nbsp; RingLens <span>PS-02 / Synthetic demo</span></header>
+<main><aside><h3 id="total"></h3><small>Ranked by risk score</small><input id="search" style="width:100%;padding:10px;margin-top:12px" placeholder="Group or application ID" aria-label="Search groups and applications"><div id="list"></div></aside><section><h2 id="title"></h2><p id="why"></p><div id="graph"></div><p>Check whether sharing has a legitimate explanation. Scores are review signals, not proof of fraud.</p><table><thead><tr><th>Application</th><th>Submitted</th><th>PIN</th><th>Amount</th><th>Arrival / 100</th></tr></thead><tbody id="detail"></tbody></table></section></main>
+<script>
+const groups=DATA_HERE, el=id=>document.getElementById(id);
+el('total').textContent=groups.length+' flagged groups';
+const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function show(i){
+ const {rows,links,id,score}=groups[i];
+ [...el('list').children].forEach((b,j)=>b.className=i===j?'active':'');
+ el('title').textContent=id+'  /  Full-file risk '+score+' of 100';
+ el('why').textContent=rows.length+' applications across '+new Set(rows.map(a=>a.pin_code)).size+' PIN codes share '+links.length+' identifiers. Total requested ₹'+rows.reduce((v,a)=>v+Number(a.amount),0).toLocaleString('en-IN')+'.';
+ let h=56*Math.max(rows.length,links.length),lines='',nodes='';
+ function box(x,y,label,color){nodes+='<rect x="'+x+'" y="'+(y-18)+'" width="202" height="36" rx="8" fill="'+color+'"/><text x="'+(x+101)+'" y="'+(y+5)+'" text-anchor="middle" fill="white" font-size="14">'+escapeText(label)+'</text>'}
+ rows.forEach((a,j)=>box(18,j*56+28,a.application_id,'#214365'));
+ links.forEach(({key,value},j)=>{
+ let y=h*(j+.5)/links.length;
+ box(468,y,({device_id:'Device',sim_hash:'SIM',payout_account_hash:'Account'})[key]+' • '+value.slice(-6),'#087d72');
+ rows.forEach((a,k)=>{if(a[key]===value)lines+='<line x1="220" y1="'+(k*56+28)+'" x2="468" y2="'+y+'" stroke="#6fa9ab" stroke-width="2"/>'})
+ });
+ el('graph').innerHTML='<svg viewBox="0 0 688 '+h+'">'+lines+nodes+'</svg>';
+ el('detail').innerHTML=rows.map(a=>'<tr>'+[a.application_id,a.ts.replace('T',' '),a.pin_code,'₹'+Number(a.amount).toLocaleString('en-IN'),a.arrival].map(v=>'<td>'+escapeText(v)+'</td>').join('')+'</tr>').join('');
+}
+groups.forEach((g,i)=>{let b=document.createElement('button');b.innerHTML='<b>'+g.score+'</b>'+g.id+' · '+g.rows.length+' apps';b.onclick=()=>show(i);el('list').append(b)});
+el('search').oninput=function(){
+ const term=this.value.trim().toUpperCase();
+ let first=-1;
+ groups.forEach((g,i)=>{
+  const hit=g.id.includes(term)||g.rows.some(a=>a.application_id.includes(term));
+  el('list').children[i].style.display=hit?'block':'none';
+  if(hit && first<0)first=i;
+ });
+ if(first>=0)show(first);
+ el('total').textContent=first<0?'No matches':term?'Search results':groups.length+' flagged groups';
+ document.querySelector('section').hidden=first<0;
+};
+if(groups.length)show(0);
+</script>

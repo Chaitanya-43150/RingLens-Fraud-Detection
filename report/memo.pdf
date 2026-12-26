@@ -1,0 +1,116 @@
+%PDF-1.4
+1 0 obj
+<</Type /Catalog /Pages 2 0 R>>
+endobj
+2 0 obj
+<</Type /Pages /Count 2 /Kids [5 0 R 7 0 R]>>
+endobj
+3 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding>>
+endobj
+4 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding>>
+endobj
+5 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 6 0 R>>
+endobj
+6 0 obj
+<</Length 4466>>
+stream
+0.0 0.475 0.412 rg 0 832 595 10 re f
+BT /F2 11 Tf 0.0 0.475 0.412 rg 42 794 Td (RINGLENS     /     DECISION MEMO                                           PS-02     /     01) Tj ET
+BT /F2 26 Tf 0.063 0.169 0.251 rg 42 748 Td (When does sharing warrant review?) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 710 Td (Decision) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 689 Td (RingLens recommends human review when the group score reaches 0.50. A shared phone alone) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 674 Td (would flag 636 applications in our file, including 547 outside any labelled ring. We) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 659 Td (therefore reduce the weight of a small group linked only by a device. This protects) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 644 Td (households at the cost of missing some small rings. The score ranks evidence and has no) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 629 Td (probability interpretation.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 594 Td (What counts as a connection) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 573 Td (Within each identifier type, we strip surrounding whitespace and compare opaque values) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 558 Td (exactly, preserving case. We never match across types. A path of shared devices, SIMs or) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 543 Td (payout accounts joins applications. Names and birth dates help count identities within a) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 528 Td (group but cannot create edges. We collapse case and whitespace in names. Geographic) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 513 Td (diversity is a context signal that needs a regional bias audit before operational use.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 478 Td (Scoring and time) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 457 Td (We fit logistic regression on linked groups from four independent seeds. Inputs include) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 442 Td (group size, distinct identities, PIN diversity, types and multiplicity of links, a) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 427 Td (24-hour span indicator and a repeat-identity flag. We cap same-identity retries at 0.08.) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 412 Td (Three identities with multiple link types score at least 0.85. One shared account or SIM) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 397 Td (across three identities scores at least 0.80. A sole device link across up to four rows) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 382 Td (multiplies risk by 0.45. These are design choices, not measured thresholds.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 347 Td (Two different operating questions) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 326 Td (run.py groups the whole input for the competition. For a live decision, replay.py) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 311 Td (processes each arrival in order and revisits only its connected history. Equal timestamps) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 296 Td (break by application ID. The first application cannot benefit from later evidence. The) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 281 Td (target is 50 ms per update at p95. One local 5,000-row replay measured 0.031 ms at p95) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 266 Td (excluding input sorting and file I/O. A large hub can make history rescoring expensive.) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 251 Td (This is an in-memory prototype.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 216 Td (How we generated the cases [1–4]) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 195 Td (Seed 26 mixes 30 rings, 100 phone-sharing groups, 100 repeated-application groups and) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 180 Td (independent rows. The four patterns share a device, a SIM, an account, or alternate) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 165 Td (devices and SIMs along a chain. Groups use fresh synthetic identifiers. Channel weights,) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 150 Td (localities, ticket sizes and timing are scenario choices. No real person, contact list,) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 135 Td (call history or message was used.) Tj ET
+0.0 0.475 0.412 RG 3 w 42 47 m 551 47 l S
+BT /F1 10 Tf 0.263 0.376 0.467 rg 42 27 Td (Build for Billions     /     Synthetic simulation                                     See report/sources.md) Tj ET
+endstream
+endobj
+7 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources <</Font <</F1 3 0 R /F2 4 0 R>>>> /Contents 8 0 R>>
+endobj
+8 0 obj
+<</Length 4170>>
+stream
+0.0 0.475 0.412 rg 0 832 595 10 re f
+BT /F2 11 Tf 0.0 0.475 0.412 rg 42 794 Td (RINGLENS     /     DECISION MEMO                                           PS-02     /     02) Tj ET
+BT /F2 26 Tf 0.063 0.169 0.251 rg 42 748 Td (What the evaluation establishes) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 710 Td (Local comparison at a fixed review threshold) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 689 Td (With every link treated as suspicious, 547 legitimate applications enter review and all) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 674 Td (195 labelled members are found. RingLens flags 189 members from 28 rings and no) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 659 Td (legitimate rows. Both missed groups are small device-only rings. On arrival, only 130) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 644 Td (members reach the cutoff. In G1058 the first two rows remain below threshold. A third) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 629 Td (identity supplies a SIM connection and raises the group to 0.85.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 594 Td (Reproducible screening results [1]) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 573 Td (The draft 0.9 checker assigns 96.8/100 on our generator and 91.7/100 on the supplied) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 558 Td (example. Ring recall falls from 28/30 to 2/3. The rank metric uses a threshold derived) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 543 Td (from negative scores and is separate from the 0.50 review cutoff. Both files were) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 528 Td (inspected during development. Hidden-case performance is unknown.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 493 Td (Family holdout and stress tests) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 472 Td (Training excludes relays. Across seeds 300–309, relay ring recall averages 100% because) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 457 Td (graph traversal recovers connected chains. The rules were designed with knowledge of) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 442 Td (relay structure. This tests a fitted-model holdout, not blind discovery. Device-only ring) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 427 Td (recall averages 75.3%. Removing both shared identifiers in the separate seed 1927 relay) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 412 Td (stress test leaves 0 of 188 members detectable. Isolated applications score zero.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 377 Td (Why the synthetic data is easier [2–4]) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 356 Td (Our 3.9% ring share meets the required 2–10% range. Experian and DLAI show roughly 1%) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 341 Td (personal-loan fraud in a separate sector comparison [4]. Product, period and fraud) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 326 Td (definitions differ. We deliberately oversample rings for testing. Independent identifiers) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 311 Td (keep unrelated groups apart. Real shared hubs can merge rings or link honest users.) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 296 Td (Repeated applications and households cover only a narrow range of benign behaviour.) Tj ET
+BT /F2 14 Tf 0.0 0.475 0.412 rg 42 261 Td (Deployment limits and safeguards) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 240 Td (Before deployment, test realistic identifier collisions, common-device hubs, repeated) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 225 Td (borrowers and region-specific effects on independently labelled histories. Calibrate the) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 210 Td (operating point to review capacity. Analysts should confirm the reason for sharing and) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 195 Td (document outcomes. Do not automatically decline an application from this score. The) Tj ET
+BT /F1 11.5 Tf 0.263 0.376 0.467 rg 42 180 Td (offline view is for synthetic records only.) Tj ET
+0.0 0.475 0.412 RG 3 w 42 47 m 551 47 l S
+BT /F1 10 Tf 0.263 0.376 0.467 rg 42 27 Td (Build for Billions     /     Synthetic simulation                                     See report/sources.md) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000117 00000 n 
+0000000212 00000 n 
+0000000312 00000 n 
+0000000442 00000 n 
+0000004958 00000 n 
+0000005088 00000 n 
+trailer
+<</Size 9 /Root 1 0 R>>
+startxref
+9308
+%%EOF
